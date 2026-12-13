@@ -21,13 +21,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="281.6134050700611" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="281.6134050700611" y="0" width="137.43284181367557" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="419.04624688373667" y="0" width="31.822443682436102" height="8" fill="#DA3434"/>
-                    <rect mask="url(#languages-bar)" x="450.8686905661728" y="0" width="3.838153481174492" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="454.7068440473473" y="0" width="1.944421663005628" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="456.65126571035296" y="0" width="1.771231359813352" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="458.4224970701663" y="0" width="1.5775029298337666" height="8" fill="#5686a5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="313.69807954551857" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="313.69807954551857" y="0" width="111.12573669141892" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="424.8238162369375" y="0" width="25.731058536403015" height="8" fill="#DA3434"/>
+                    <rect mask="url(#languages-bar)" x="450.5548747733405" y="0" width="4.442838788438662" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="454.9977135617791" y="0" width="2.15452123315064" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="457.15223479492977" y="0" width="1.572224563566823" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="458.7244593584966" y="0" width="1.2755406415033856" height="8" fill="#5686a5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -39,7 +39,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>61.22%</div>
+                                <div>68.2%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -50,18 +50,18 @@
                                 CMake
                             </div>
                             <small>
-                                <div>6.92%</div>
+                                <div>5.59%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#000080" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#384d54" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Lua
+                                Dockerfile
                             </div>
                             <small>
-                                <div>0.42%</div>
+                                <div>0.47%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -72,7 +72,7 @@
                                 GLSL
                             </div>
                             <small>
-                                <div>0.34%</div>
+                                <div>0.28%</div>
                             </small>
                         </div>
                     </section>
@@ -85,7 +85,7 @@
                                 C/C++
                             </div>
                             <small>
-                                <div>29.88%</div>
+                                <div>24.16%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -96,18 +96,18 @@
                                 Shell
                             </div>
                             <small>
-                                <div>0.83%</div>
+                                <div>0.97%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#384d54" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#000080" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Dockerfile
+                                Lua
                             </div>
                             <small>
-                                <div>0.39%</div>
+                                <div>0.34%</div>
                             </small>
                         </div>
                     </section>
